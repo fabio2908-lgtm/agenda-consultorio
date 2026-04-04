@@ -162,7 +162,7 @@ body{font-family:'DM Sans',sans-serif;background:var(--offwhite);color:var(--ink
 /* MIDIA */
 .midia-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
 .midia-item{border-radius:12px;overflow:hidden;height:220px;position:relative}
-.midia-item img{width:100%;height:100%;object-fit:cover;transition:transform 0.4s}
+.midia-item img{width:100%;height:100%;object-fit:cover;object-position:top;transition:transform 0.4s}
 .midia-item:hover img{transform:scale(1.04)}
 .midia-badge{position:absolute;bottom:0.75rem;left:0.75rem;background:rgba(0,0,0,0.65);color:white;font-size:0.72rem;font-weight:500;padding:0.3rem 0.75rem;border-radius:20px}
 
@@ -556,8 +556,6 @@ function SitePalestras(){
     </div>
     <div className="gal-bot" style={{marginTop:"1rem"}}>
       <div className="gal-item" style={{height:"210px"}}><img src={IMG_PAL3} alt="Treinamento"/></div>
-      <div className="gal-item" style={{height:"210px"}}><img src={IMG_TV1} alt="Band TV"/></div>
-      <div className="gal-item" style={{height:"210px"}}><img src={IMG_RADIO} alt="Radio"/></div>
     </div>
   </section>);
 }
