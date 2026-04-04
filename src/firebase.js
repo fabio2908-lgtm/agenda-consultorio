@@ -1,11 +1,5 @@
-// src/firebase.js
-// ===========================================================
-// PASSO OBRIGATORIO: Substitua os valores abaixo pelas suas
-// credenciais do Firebase (Console do Firebase > Web App)
-// ===========================================================
 import { initializeApp } from "firebase/app";
 import { getFirestore } from "firebase/firestore";
-import { getAuth } from "firebase/auth";
 
 const firebaseConfig = {
   apiKey: "AIzaSyBxOs95jSahgPY1IW4MCiz3GbtmWob38X8",
@@ -18,4 +12,3 @@ const firebaseConfig = {
 
 const app = initializeApp(firebaseConfig);
 export const db = getFirestore(app);
-export const auth = getAuth(app);
